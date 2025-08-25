@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1920pt" height="1080pt" viewBox="0 0 1920 1080" version="1.1">
+<defs>
+<g>
+<symbol overflow="visible" id="glyph0-0">
+<path style="stroke:none;" d="M 0.332031 1.179688 L 0.332031 -4.699219 L 3.664062 -4.699219 L 3.664062 1.179688 Z M 0.707031 0.808594 L 3.292969 0.808594 L 3.292969 -4.328125 L 0.707031 -4.328125 Z "/>
+</symbol>
+<symbol overflow="visible" id="glyph0-1">
+<path style="stroke:none;" d="M 3.199219 -3.460938 L 4.085938 -0.757812 L 4.867188 -3.113281 L 4.367188 -3.113281 L 4.367188 -3.460938 L 5.617188 -3.460938 L 5.617188 -3.113281 L 5.234375 -3.113281 L 4.207031 0 L 3.707031 0 L 2.855469 -2.585938 L 2 0 L 1.519531 0 L 0.496094 -3.113281 L 0.105469 -3.113281 L 0.105469 -3.460938 L 1.671875 -3.460938 L 1.671875 -3.113281 L 1.113281 -3.113281 L 1.886719 -0.757812 L 2.78125 -3.460938 Z "/>
+</symbol>
+</g>
+</defs>
+<g id="surface121">
+<g style="fill:rgb(100%,100%,100%);fill-opacity:1;">
+  <use xlink:href="#glyph0-1" x="30" y="26.1875"/>
+</g>
+</g>
+</svg>

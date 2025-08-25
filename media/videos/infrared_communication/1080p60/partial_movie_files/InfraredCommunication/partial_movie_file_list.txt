@@ -1,0 +1,10 @@
+# This file is used internally by FFMPEG.
+file 'file:C:/ShyftIT/Esc@pe2025/animations/media/videos/infrared_communication/1080p60/partial_movie_files/InfraredCommunication/3977891868_2484901562_223132457.mp4'
+file 'file:C:/ShyftIT/Esc@pe2025/animations/media/videos/infrared_communication/1080p60/partial_movie_files/InfraredCommunication/2852726489_1959358871_2479349938.mp4'
+file 'file:C:/ShyftIT/Esc@pe2025/animations/media/videos/infrared_communication/1080p60/partial_movie_files/InfraredCommunication/2852726489_1249680792_1159835992.mp4'
+file 'file:C:/ShyftIT/Esc@pe2025/animations/media/videos/infrared_communication/1080p60/partial_movie_files/InfraredCommunication/2852726489_3317210433_2067140697.mp4'
+file 'file:C:/ShyftIT/Esc@pe2025/animations/media/videos/infrared_communication/1080p60/partial_movie_files/InfraredCommunication/2852726489_4083179743_1060231254.mp4'
+file 'file:C:/ShyftIT/Esc@pe2025/animations/media/videos/infrared_communication/1080p60/partial_movie_files/InfraredCommunication/2852726489_3738437225_3430756002.mp4'
+file 'file:C:/ShyftIT/Esc@pe2025/animations/media/videos/infrared_communication/1080p60/partial_movie_files/InfraredCommunication/2852726489_2799237906_3908592753.mp4'
+file 'file:C:/ShyftIT/Esc@pe2025/animations/media/videos/infrared_communication/1080p60/partial_movie_files/InfraredCommunication/2852726489_2012986099_1152709352.mp4'
+file 'file:C:/ShyftIT/Esc@pe2025/animations/media/videos/infrared_communication/1080p60/partial_movie_files/InfraredCommunication/2852726489_1141282389_3055174460.mp4'

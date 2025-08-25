@@ -1,0 +1,3 @@
+# This file is used internally by FFMPEG.
+file 'file:C:/ShyftIT/Esc@pe2025/animations/media/videos/click_sequence_translation/1080p60/partial_movie_files/ClickSequenceTranslation/3977891868_1144053332_223132457.mp4'
+file 'file:C:/ShyftIT/Esc@pe2025/animations/media/videos/click_sequence_translation/1080p60/partial_movie_files/ClickSequenceTranslation/2852726489_1141282389_3730417551.mp4'
